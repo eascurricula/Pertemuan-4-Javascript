@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>belajar javascript</h1>
+    <script>
+        // fungsi permainan
+        function myGame() {
+            let mulai;
+
+            while (true) {
+                let nama = prompt("masukkan nama kamu");
+                alert("welcome in the game " + nama);
+                let lanjut = confirm ("apakah kamu ingin bermain?");
+                if (lanjut) {
+                    let guest1 = prompt("2 + 2 = ?");
+                    if (guest1 == 4) {
+                        alert("KEREN, benar");
+                    } else {
+                        alert("UPSS! no no, coba lagi bess");
+                        break;
+                    }
+
+                    // pertanyaan kedua
+                    let guest2 = prompt("10 + 8 = ?");
+                    if (guest2 == 18) {
+                        alert("KEREN, benar");
+                        alert("proud of u, kamu menang!");
+                    } else {
+                        alert("UPSS! no no, coba lagi bess");
+                        alert("kamu dikeluarkan dari game, coba lagi yaa " + nama);
+                        break;
+                    }
+                } else {
+                    alert("YIPPYYYY... sampai jumpa lagi!");
+                }           
+            }   
+        }   
+    </script>
+
+    <button onclick="myGame()">mulai bermain</button>
+</body>
+</html>
